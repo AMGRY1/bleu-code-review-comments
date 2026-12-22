@@ -1,0 +1,4 @@
+dimension,n,ordinal_alpha,exact_agreement
+relevance,64,0.6975761501203146,0.578125
+comprehensiveness,64,0.7081229313675056,0.6875
+conciseness,64,0.7281825510516884,0.65625

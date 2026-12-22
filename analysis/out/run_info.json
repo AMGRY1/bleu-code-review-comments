@@ -1,0 +1,17 @@
+{
+ "run_date": "2026-12-22",
+ "python": "3.13.3",
+ "sacrebleu": "2.6.0",
+ "rouge_score": "0.1.2",
+ "scipy": "1.18.1",
+ "numpy": "2.5.4",
+ "krippendorff": "0.9.0",
+ "pandas": "3.1.2",
+ "bootstrap": {
+  "B": 1000,
+  "seed": 42,
+  "type": "cluster by change"
+ },
+ "platform": "Windows-10-10.0.19045-SP0",
+ "processor": "Intel64 Family 6 Model 158 Stepping 9, GenuineIntel"
+}

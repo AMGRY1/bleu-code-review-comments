@@ -1,0 +1,11 @@
+system,bug,other,style,All
+codellama_13b,0,53,0,53
+codereviewer,14,49,35,98
+deepseekcoder,14,39,45,98
+gpt3.5,15,41,42,98
+knn,8,66,24,98
+llama3,18,31,49,98
+lstm,2,76,20,98
+magicoder,19,46,33,98
+stable_code,4,34,60,98
+All,94,435,308,837
